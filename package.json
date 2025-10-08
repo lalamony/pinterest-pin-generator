@@ -1,0 +1,29 @@
+{
+  "name": "pinterest-pin-generator",
+  "version": "1.0.0",
+  "description": "API لإنشاء صور Pinterest احترافية",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "pinterest",
+    "image-generator",
+    "api",
+    "express",
+    "canvas"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "canvas": "^2.11.2",
+    "axios": "^1.6.2",
+    "sharp": "^0.33.0",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
